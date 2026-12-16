@@ -1,0 +1,26 @@
+{
+  "name": "fangyu-student-workbench",
+  "display_name": "房语AI大学生工作台",
+  "version": "2.0.0",
+  "schema_version": 1,
+  "entry": "SKILL.md",
+  "homepage": "https://github.com/fuxiworkspace-lgtm/fangyu-ai-workbench",
+  "localized": {
+    "zh": {
+      "display_name": "房语AI大学生工作台",
+      "summary": "本地运行的大学生工作台：管理课表、学科资料、成绩GPA、证书、升学就业规划、学习计划和宿舍生活，数据只保存在本机浏览器；AI 由用户自定义配置的模型 API 驱动（文字/图片/视频三类，OpenAI 兼容），无需平台账号授权。",
+      "description": "打开即用的大学生工作台：将课表、学科资料、成绩GPA、证书驾照、升学就业规划、学习计划、专注计时和宿舍生活集中在一个本地网站中。支持周课表、课程资料与复习卡片、成绩与GPA趋势、考试证书、考研保研留学就业规划、学习任务与专注统计、睡眠运动饮食记录。AI 能力由用户自己填写 Base URL / API Key / 模型名接入，支持 OpenAI、DeepSeek、智谱、阿里百炼、Moonshot 及任意兼容网关，密钥只保存在本机 config.json。",
+      "tags": [
+        "大学生",
+        "课表",
+        "成绩GPA",
+        "学习计划",
+        "宿舍生活",
+        "AI助手",
+        "自定义模型",
+        "本地应用"
+      ]
+    }
+  },
+  "changelog": "自定义模型版：移除原平台授权门禁与内置模型网关；新增文字/图片/视频三类模型的自定义配置（Base URL、API Key、模型名、请求路径、轮询路径），OpenAI 兼容转发，密钥只存本机 config.json；设置页提供服务商预设、连接测试与保存；AI 助手新增图片/视频生成入口；品牌全面替换为房语AI（玫瑰粉主色 + 暖金辅助）。"
+}
