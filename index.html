@@ -100,6 +100,8 @@ svg.ava { border-radius: 50%; overflow: hidden; }
 .me-name { font-size: 13px; font-weight: 600; line-height: 1.2; }
 .me-sub { font-size: 11.5px; color: var(--ink3); line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 130px; }
 .sign { font-size: 10.5px; letter-spacing: .3px; color: #c2c2bf; padding: 8px 10px 0; font-family: var(--num); white-space: nowrap; }
+.sign .source-credit { display: block; margin-top: 3px; font-size: 9px; line-height: 1.4; }
+.side .source-credit { text-align: right; }
 
 /* ---------- 通用组件 ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; padding: 0 16px; border-radius: 999px; font-size: 13px; font-weight: 500; white-space: nowrap; transition: background .15s, transform .1s; }
@@ -3685,7 +3687,7 @@ var UI = {
       '<div class="nav-label">最近对话</div><div class="recent" id="recentChats"></div>' +
       '<div class="side-foot"><nav class="nav">' + navItem('settings', ICON.gear, '设置') + '</nav>' +
       '<button class="me-btn" data-act="go" data-page="settings" data-sec="me" id="meBtn"></button>' +
-      '<div class="sign">© 2026 米核 miheai · © 2026 房语AI fangyuai</div></div>' +
+      '<div class="sign">© 2026 房语AI fangyuai<small class="source-credit">© 2026 米核 miheai</small></div></div>' +
       '</aside>' +
       '<main class="main" id="main"></main>' +
       '<aside class="rail" id="rail"></aside>' +
@@ -7385,7 +7387,7 @@ function showWelcome() {
     '<div class="w-mode"><button class="' + (Welcome.mode === 'demo' ? 'on' : '') + '" data-act="w-mode" data-m="demo"><b>先看看示例同学</b>大三计算机专业，有成绩、证书和规划</button><button class="' + (Welcome.mode === 'blank' ? 'on' : '') + '" data-act="w-mode" data-m="blank"><b>直接用我自己的</b>空宿舍，自己录课表和成绩</button></div>' +
     '<div id="wBlank" class="' + (Welcome.mode === 'blank' ? '' : 'hide') + '" style="margin:-10px auto 22px">' + welcomeFields(keepV || { name: '', school: '', major: '', degree: '本科', enrollYear: m >= 9 ? y : y - 1 }) + '</div>' +
     '<button class="btn btn-dark w-go" data-act="w-go">走进我的宿舍</button>' +
-    '<div class="muted inl" style="font-size:12px;margin-top:30px">' + ICON.lock.replace('width="14" height="14"', 'width="12" height="12"') + ' 所有数据只保存在这台电脑的浏览器里</div><div class="sign" style="padding-top:34px">© 2026 米核 miheai · © 2026 房语AI fangyuai</div></div>';
+    '<div class="muted inl" style="font-size:12px;margin-top:30px">' + ICON.lock.replace('width="14" height="14"', 'width="12" height="12"') + ' 所有数据只保存在这台电脑的浏览器里</div><div class="sign" style="padding-top:34px">© 2026 房语AI fangyuai<small class="source-credit">© 2026 米核 miheai</small></div></div>';
 }
 function brandMarkFor(look) { var keep = S.settings.look; S.settings.look = look; var h = brandMark().replace('class="brand-mark"', 'class="brand-mark" style="width:48px;height:48px"'); S.settings.look = keep; return h; }
 UI.act['w-look'] = function (el) {
